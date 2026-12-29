@@ -1,0 +1,28 @@
+/* Hallmark · shape: one large work on a thread, then price rows · genre: editorial · theme: custom · job: visit · idea: "The salon's haircuts are strung like pearls; pick one and see the same work from another side" · vibe: "stone, dark cherry, round, calm, precise"
+ * paper: #E3E6E8 · accent: #90122F · display: Unbounded · body: Onest · hero: a big round haircut photo on the salon's stone wall, held by a thread of six works · nav: plain row with phone · footer: one line on dark · imagery: client photos · signature: turn the haircut to its other side
+ * axes: cool light/round sans/cherry · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: E, motion kept to the thread, the turn and the price rows */
+@font-face { font-family: Unbounded; src: url(../assets/fonts/unbounded-cyrillic-wght-normal.woff2) format("woff2"); font-weight: 200 900; font-display: swap; unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: Unbounded; src: url(../assets/fonts/unbounded-latin-wght-normal.woff2) format("woff2"); font-weight: 200 900; font-display: swap; unicode-range: U+0000-00FF,U+2000-206F,U+20AC,U+2122; }
+@font-face { font-family: Onest; src: url(../assets/fonts/onest-cyrillic-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116; }
+@font-face { font-family: Onest; src: url(../assets/fonts/onest-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF,U+2000-206F,U+20AC,U+2122; }
+:root {
+  --color-bg: #E3E6E8;
+  --color-text: #4C0213;
+  --color-accent: #90122F;
+  --white: #FFFFFF;
+  --pink: #FFC3D0;
+  --color-accent-ink: #FFFFFF;
+  --stone-deep: #C9CED2;
+  --line: #D5D9DC;
+  --line-dark: #7D3B4B;
+  --gutter: max(var(--space), (100vw - 1440px) / 2);
+  --font-display: Unbounded, system-ui, sans-serif;
+  --font-body: Onest, system-ui, sans-serif;
+  --radius: 4px;
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+  --dur: 600ms;
+  --space: clamp(1.25rem, 0.6rem + 2.6vw, 4rem);
+  --container: 1360px;
+  --header-h: 76px;
+}
